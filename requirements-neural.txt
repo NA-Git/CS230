@@ -1,0 +1,7 @@
+-r requirements.txt
+bert-score==0.3.13
+unbabel-comet==2.2.7
+transformers==4.45.2
+torch==2.5.1
+pytorch-lightning==2.4.0
+setuptools<81
